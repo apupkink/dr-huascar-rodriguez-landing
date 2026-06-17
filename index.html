@@ -1,401 +1,352 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Huáscar Rodríguez Galbán | Cirugía de Tórax Avanzada</title>
-    <meta name="description" content="Evaluación especializada para patologías torácicas, pulmonares, pleurales y mediastínicas. Enfoque en cirugía robótica y mínimamente invasiva.">
+    <title>Dr. Huáscar Rodríguez Galbán — Cirujano de Tórax · Cirugía Robótica · Santiago</title>
+    <meta name="description" content="Cirujano de tórax con más de 17 años de experiencia en cirugía robótica torácica, broncoscopia intervencional y trasplante pulmonar. Clínica Las Condes, San Borja Arriarán.">
+    <meta property="og:image" content="doctor-huascar-rodriguez.png">
     
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300&display=swap" rel="stylesheet">
     
-    <!-- Phosphor Icons -->
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css?v=1.0.5">
+    <script src="script.js" defer></script>
     
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dr. Huáscar Rodríguez Galbán",
+      "medicalSpecialty": "Cirugía de Tórax",
+      "alumniOf": ["Universidad de La Habana", "Universidad de Los Andes", "Hospital Albert Einstein"],
+      "worksFor": ["Clínica Las Condes", "Hospital Clínico San Borja Arriarán"]
+    }
+    </script>
 </head>
 <body>
-
-    <!-- Header / Navbar -->
-    <header class="navbar">
-        <div class="container navbar-container">
-            <a href="#" class="logo">
-                <span class="logo-title">Dr. Huáscar Rodríguez Galbán</span>
-                <span class="logo-subtitle">Cirujano de Tórax</span>
-            </a>
-            
-            <nav class="nav-links" id="nav-links">
-                <a href="#especializacion">Especialización</a>
-                <a href="#cuando-consultar">¿Cuándo Consultar?</a>
-                <a href="#tecnologia">Tecnología</a>
-                <a href="#sobre-mi">El Doctor</a>
-                <a href="#contacto" class="btn btn-primary nav-btn">Agendar Evaluación</a>
+    <!-- 3.0 Header sticky -->
+    <header class="site-header" id="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo-line-1">DR. HUÁSCAR RODRÍGUEZ GALBÁN</div>
+            </div>
+            <nav class="header-center">
+                <ul class="nav-links">
+                    <li><a href="#perfil" class="nav-link">Práctica</a></li>
+                    <li class="nav-sep">&middot;</li>
+                    <li><a href="#trayectoria" class="nav-link">Trayectoria</a></li>
+                    <li class="nav-sep">&middot;</li>
+                    <li><a href="#tecnologia" class="nav-link">Tecnología</a></li>
+                    <li class="nav-sep">&middot;</li>
+                    <li><a href="#centros" class="nav-link">Centros</a></li>
+                    <li class="nav-sep">&middot;</li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
             </nav>
-            
-            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
-                <i class="ph ph-list"></i>
-            </button>
+            <div class="header-right">
+                <a href="#contacto" class="btn-header">Agendar consulta &rarr;</a>
+            </div>
         </div>
     </header>
 
     <main>
-        <!-- 1. Hero Section -->
-        <section class="hero" id="inicio">
-            <div class="container hero-container">
+        <!-- 3.1 HERO -->
+        <section class="section-hero">
+            <div class="hero-image-wrap fade-in-image">
+                <img src="https://assets.cdn.filesafe.space/AcBkNLsBUgoHOnnIAOvV/media/6a223597fc95b245497b8df5.png" alt="Dr. Huáscar Rodríguez Galbán" class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-container">
                 <div class="hero-content">
-                    <span class="badge">Especialista en Cirugía Robótica</span>
-                    <h1 class="hero-title">Cirugía de Tórax Avanzada con Enfoque Mínimamente Invasivo y Robótico</h1>
-                    <p class="hero-subtitle">Evaluación especializada para patologías torácicas, pulmonares, pleurales y mediastínicas, con un enfoque médico preciso, humano y apoyado en tecnología quirúrgica avanzada.</p>
+                    <h1 class="hero-title">
+                        <span class="line-wrap"><span class="line-inner">Dr. Huáscar Rodríguez</span></span>
+                        <span class="line-wrap"><span class="line-inner">Galbán</span></span>
+                    </h1>
                     
-                    <div class="hero-doctor-info">
-                        <strong>Dr. Huáscar Rodríguez Galbán</strong>
-                        <span>Cirujano de Tórax</span>
-                        <p>Enfoque en videotoracoscopía, cirugía mínimamente invasiva y broncoscopia intervencional.</p>
+                    <p class="hero-subtitle fade-in">Cirujano de tórax con diecisiete años de experiencia clínica en cirugía robótica, broncoscopia intervencional y trasplante pulmonar.</p>
+                    
+                    <div class="hero-credentials fade-in">
+                        CLÍNICA LAS CONDES &middot; HOSPITAL SAN BORJA ARRIARÁN
                     </div>
+                    
+                    <div class="hero-actions fade-in">
+                        <a href="#contacto" class="btn-primary">AGENDAR CONSULTA</a>
+                        <a href="#perfil" class="btn-secondary btn-secondary-hero">Conocer la práctica &rarr;</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-caption">Fotografía: Santiago, 2026</div>
+        </section>
 
-                    <div class="hero-actions">
-                        <a href="#contacto" class="btn btn-primary btn-large">
-                            Agendar evaluación <i class="ph ph-calendar-plus"></i>
-                        </a>
-                        <a href="#" class="btn btn-secondary btn-large">
-                            Consultar por WhatsApp <i class="ph ph-whatsapp-logo"></i>
-                        </a>
+        <!-- 3.2 BANDA DE CIFRAS -->
+        <section class="section-stats bg-navy">
+            <div class="stats-container">
+                <div class="eyebrow text-center eyebrow-light">
+                    UNA TRAYECTORIA RESPALDADA POR LOS NÚMEROS
+                    <hr class="eyebrow-line center">
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="counter" data-target="17">0</span><sup class="text-copper">+</sup></div>
+                        <div class="stat-label">AÑOS EN<br>CIRUGÍA DE<br>TÓRAX</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="counter" data-target="2">0</span></div>
+                        <div class="stat-label">CENTROS<br>MÉDICOS DE<br>REFERENCIA</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="counter" data-target="17">0</span><sup class="text-copper">+</sup></div>
+                        <div class="stat-label">PUBLICACIONES<br>CIENTÍFICAS Y<br>PRESENTACIONES</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-num"><span class="counter" data-target="1">0</span></div>
+                        <div class="stat-label">PRIMER TRASPLANTE<br>PULMONAR EN PACIENTE<br>COVID-19+ EN<br>LATINOAMÉRICA</div>
                     </div>
                 </div>
-                <div class="hero-image">
-                    <div class="image-wrapper">
-                        <img src="assets/img/doctor-portrait.png" alt="Dr. Huáscar Rodríguez Galbán, Cirujano de Tórax">
+            </div>
+        </section>
+
+        <!-- 3.3 PERFIL -->
+        <section id="perfil" class="section-profile">
+            <div class="profile-container grid-12">
+                <div class="profile-left span-5">
+                    <img src="https://assets.cdn.filesafe.space/AcBkNLsBUgoHOnnIAOvV/media/6a22359ff607d4002b85bd4d.jpeg" alt="Retrato del Doctor" class="profile-image">
+                    <div class="profile-badge">
+                        <div class="badge-name">DR. HUÁSCAR RODRÍGUEZ GALBÁN, MD</div>
+                        <div class="badge-cred">Médico Cirujano &middot; Universidad de La Habana</div>
+                        <div class="badge-cred">Especialidad Cirugía de Tórax &middot; Universidad de Los Andes</div>
+                        <div class="badge-cred">Cirugía Robótica &middot; Hospital Albert Einstein, São Paulo</div>
                     </div>
                 </div>
+                <div class="profile-right span-7">
+                    <div class="eyebrow">
+                        PERFIL PROFESIONAL
+                        <hr class="eyebrow-line">
+                    </div>
+                    <h2 class="section-title">Una práctica enfocada<br>en cirugía torácica compleja.</h2>
+                    
+                    <div class="profile-body text-serif-body">
+                        <p>El Dr. Huáscar Rodríguez Galbán es cirujano de tórax con más de 17 años de experiencia clínica. Su práctica se concentra en patologías quirúrgicas del tórax —cáncer pulmonar, tumores mediastínicos, enfermedades pleurales y de la vía aérea— con énfasis particular en abordajes mínimamente invasivos.</p>
+                        
+                        <p>Completó su formación de pregrado en la Universidad de La Habana, su especialidad en cirugía de tórax en la Universidad de Los Andes de Santiago, y su entrenamiento en cirugía robótica torácica en el Hospital Albert Einstein de São Paulo, uno de los centros de referencia más importantes de Latinoamérica.</p>
+                        
+                        <p>Actualmente ejerce en Clínica Las Condes y el Hospital Clínico San Borja Arriarán. Forma parte del equipo que realizó el primer trasplante pulmonar a un paciente con COVID-19 en Chile y Latinoamérica, y ha presentado trabajos científicos en sociedades nacionales sobre cáncer pulmonar, tumores de pared torácica y malignidades tímicas.</p>
+                    </div>
+                    
+                    <blockquote class="pull-quote">
+                        <span class="quote-mark">"</span>
+                        <p class="quote-text">La cirugía torácica no admite improvisación. Cada caso se estudia antes de operar.</p>
+                        <cite class="quote-author">&mdash; DR. HUÁSCAR RODRÍGUEZ GALBÁN</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.4 TECNOLOGÍA -->
+        <section id="tecnologia" class="section-technology bg-paper">
+            <div class="tech-hero">
+                <img src="da-vinci.png" alt="Sistema Da Vinci" class="tech-image">
+                <div class="tech-caption">Sistema Da Vinci Xi &middot; Hospital &middot; 2026</div>
             </div>
             
-            <!-- Franja de Confianza -->
-            <div class="trust-banner">
-                <div class="container trust-container">
-                    <div class="trust-item"><i class="ph ph-lungs"></i> Cirugía de Tórax</div>
-                    <div class="trust-item"><i class="ph ph-robot"></i> Cirugía Robótica</div>
-                    <div class="trust-item"><i class="ph ph-monitor-play"></i> Videotoracoscopía</div>
-                    <div class="trust-item"><i class="ph ph-stethoscope"></i> Evaluación Especializada</div>
+            <div class="tech-container grid-12">
+                <div class="tech-left span-5">
+                    <div class="eyebrow">
+                        TECNOLOGÍA QUIRÚRGICA
+                        <hr class="eyebrow-line">
+                    </div>
+                    <h2 class="section-title">Cirugía robótica torácica.</h2>
+                </div>
+                <div class="tech-right span-7">
+                    <p class="text-serif-body">El Dr. Rodríguez Galbán es uno de los pocos cirujanos de tórax en Chile entrenados en cirugía robótica con sistema Da Vinci, formación que completó en el Hospital Albert Einstein de São Paulo. La cirugía robótica permite realizar resecciones pulmonares y mediastínicas complejas a través de pequeñas incisiones, con menor trauma quirúrgico, menos dolor postoperatorio, y recuperación más rápida que las técnicas tradicionales.</p>
+                    
+                    <ul class="tech-list text-sans-body">
+                        <li><span class="bullet">&middot;</span> Resección de tumores pulmonares</li>
+                        <li><span class="bullet">&middot;</span> Cirugía mediastinal (tumores tímicos)</li>
+                        <li><span class="bullet">&middot;</span> Lobectomías y segmentectomías</li>
+                        <li><span class="bullet">&middot;</span> Procedimientos diagnósticos complejos</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <!-- 2. Sección de Autoridad / Credenciales -->
-        <section class="authority section-padding bg-light" id="especializacion">
-            <div class="container">
-                <div class="section-header text-center">
-                    <h2 class="section-title">Especialización quirúrgica para patologías torácicas complejas</h2>
-                    <p class="section-description">El Dr. Huáscar Rodríguez Galbán enfoca su práctica en la evaluación y tratamiento quirúrgico de patologías del tórax, integrando experiencia clínica, tecnología quirúrgica avanzada y una atención clara para cada paciente.</p>
+        <!-- 3.5 ÁREAS DE PRÁCTICA -->
+        <section id="trayectoria" class="section-areas">
+            <div class="areas-container">
+                <div class="eyebrow">
+                    ÁREAS DE PRÁCTICA
+                    <hr class="eyebrow-line">
+                </div>
+                <h2 class="section-title">Patologías que trato.</h2>
+                
+                <div class="areas-list">
+                    <div class="area-item grid-12">
+                        <div class="area-num span-1">01</div>
+                        <div class="area-name span-4">Cáncer pulmonar</div>
+                        <div class="area-desc span-7">Diagnóstico, estadificación y tratamiento quirúrgico del cáncer de pulmón primario y metastásico.</div>
+                    </div>
+                    <div class="area-item grid-12">
+                        <div class="area-num span-1">02</div>
+                        <div class="area-name span-4">Cirugía robótica torácica</div>
+                        <div class="area-desc span-7">Resección de tumores pulmonares y mediastínicos con sistema Da Vinci.</div>
+                    </div>
+                    <div class="area-item grid-12">
+                        <div class="area-num span-1">03</div>
+                        <div class="area-name span-4">Tumores mediastinales</div>
+                        <div class="area-desc span-7">Cirugía de tumores tímicos, neurogénicos y otros tumores del mediastino.</div>
+                    </div>
+                    <div class="area-item grid-12">
+                        <div class="area-num span-1">04</div>
+                        <div class="area-name span-4">Trasplante pulmonar</div>
+                        <div class="area-desc span-7">Evaluación, procedimiento y seguimiento de pacientes en lista de trasplante.</div>
+                    </div>
+                    <div class="area-item grid-12">
+                        <div class="area-num span-1">05</div>
+                        <div class="area-name span-4">Broncoscopia intervencional</div>
+                        <div class="area-desc span-7">Diagnóstico y tratamiento endoscópico de la vía aérea.</div>
+                    </div>
+                    <div class="area-item grid-12">
+                        <div class="area-num span-1">06</div>
+                        <div class="area-name span-4">Cirugía de pared torácica</div>
+                        <div class="area-desc span-7">Tumores y deformidades de la pared torácica, hernias pulmonares, mesotelioma.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.6 CENTROS -->
+        <section id="centros" class="section-centers bg-paper">
+            <div class="centers-container">
+                <div class="eyebrow">
+                    CENTROS DE EJERCICIO
+                    <hr class="eyebrow-line">
+                </div>
+                <h2 class="section-title">Dos centros en Santiago.</h2>
+                
+                <div class="centers-grid">
+                    <div class="center-card">
+                        <div class="center-map-wrap">
+                            <iframe src="https://maps.google.com/maps?q=Clinica+Las+Condes,+Lo+Fontecilla+441,+Las+Condes,+Santiago&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0" title="Mapa de Clínica Las Condes"></iframe>
+                        </div>
+                        <h3 class="center-name">CLÍNICA LAS CONDES</h3>
+                        <hr class="center-line">
+                        <div class="center-address">Lo Fontecilla 441<br>Las Condes, Santiago</div>
+                        <div class="center-info">
+                            <div class="info-row"><span class="info-label">Consultas</span> [PLACEHOLDER]</div>
+                            <div class="info-row"><span class="info-label">Horario</span> [PLACEHOLDER]</div>
+                        </div>
+                        <a href="#" target="_blank" rel="noopener" class="btn-secondary">Ver en el mapa &rarr;</a>
+                    </div>
+                    <div class="center-card">
+                        <div class="center-map-wrap">
+                            <iframe src="https://maps.google.com/maps?q=Hospital+Clinico+San+Borja+Arriaran,+Santa+Rosa+1234,+Santiago+Centro&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0" title="Mapa del Hospital Clínico San Borja Arriarán"></iframe>
+                        </div>
+                        <h3 class="center-name">HOSPITAL CLÍNICO SAN BORJA ARRIARÁN</h3>
+                        <hr class="center-line">
+                        <div class="center-address">Santa Rosa 1234<br>Santiago Centro</div>
+                        <div class="center-info">
+                            <div class="info-row"><span class="info-label">Consultas</span> [PLACEHOLDER]</div>
+                            <div class="info-row"><span class="info-label">Horario</span> [PLACEHOLDER]</div>
+                        </div>
+                        <a href="#" target="_blank" rel="noopener" class="btn-secondary">Ver en el mapa &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3.7 PRODUCCIÓN CIENTÍFICA -->
+        <section class="section-science">
+            <div class="science-container">
+                <div class="eyebrow">
+                    PRODUCCIÓN ACADÉMICA
+                    <hr class="eyebrow-line">
+                </div>
+                <h2 class="section-title">Investigación y publicaciones.</h2>
+                
+                <ul class="citation-list">
+                    <li class="citation-item">
+                        <div class="citation-year">2020</div>
+                        <div class="citation-body">Undurraga F, Rodríguez Galbán H, Vega J, et al.<br>Trasplante pulmonar en paciente COVID-19 positivo: primera experiencia en Chile y Latinoamérica.<br>Congreso Chileno de Cirugía.</div>
+                    </li>
+                    <li class="citation-item">
+                        <div class="citation-year">2020</div>
+                        <div class="citation-body">Morel B, Pedraza B, Rodríguez Galbán H, et al.<br>Osteomielitis costal por Salmonella en paciente inmunocompetente.<br>Sociedad de Cirujanos de Chile.</div>
+                    </li>
+                </ul>
+                <a href="#" target="_blank" rel="noopener" class="btn-secondary text-copper-override">Ver perfil completo en Google Scholar &rarr;</a>
+            </div>
+        </section>
+
+        <!-- 3.8 CTA FINAL -->
+        <section id="contacto" class="section-cta bg-navy">
+            <div class="cta-container">
+                <div class="eyebrow eyebrow-light text-copper-light">
+                    CONSULTA Y AGENDAMIENTO
+                    <hr class="eyebrow-line">
+                </div>
+                <h2 class="cta-title">Solicitar una hora.</h2>
+                
+                <p class="cta-desc">Las consultas se coordinan directamente con la secretaria del Dr. Rodríguez. Si usted llega derivado por su médico tratante, traiga consigo informes previos, imágenes y exámenes recientes. La consulta inicial dura entre 30 y 45 minutos.</p>
+                
+                <div class="contact-channels">
+                    <hr class="channel-line">
+                    <a href="tel:[PLACEHOLDER]" class="channel-row">
+                        <span class="channel-label">TELÉFONO</span>
+                        <span class="channel-val">[PLACEHOLDER] <span class="arrow">&rarr;</span></span>
+                    </a>
+                    <hr class="channel-line">
+                    <a href="https://wa.me/[PLACEHOLDER]" target="_blank" rel="noopener" class="channel-row">
+                        <span class="channel-label">WHATSAPP</span>
+                        <span class="channel-val">[PLACEHOLDER] <span class="arrow">&rarr;</span></span>
+                    </a>
+                    <hr class="channel-line">
+                    <a href="mailto:[PLACEHOLDER]" class="channel-row">
+                        <span class="channel-label">CORREO</span>
+                        <span class="channel-val">[PLACEHOLDER] <span class="arrow">&rarr;</span></span>
+                    </a>
+                    <hr class="channel-line">
                 </div>
                 
-                <div class="cards-grid-4">
-                    <div class="card">
-                        <div class="card-icon"><i class="ph ph-lungs"></i></div>
-                        <h3 class="card-title">Cirugía de Tórax</h3>
-                        <p class="card-text">Evaluación especializada de enfermedades que afectan pulmones, pleura, mediastino y estructuras torácicas.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon"><i class="ph ph-crosshair"></i></div>
-                        <h3 class="card-title">Cirugía Mínimamente Invasiva</h3>
-                        <p class="card-text">Abordajes quirúrgicos modernos que, cuando están indicados, permiten procedimientos más precisos y planificados.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon"><i class="ph ph-robot"></i></div>
-                        <h3 class="card-title">Cirugía Robótica</h3>
-                        <p class="card-text">Uso de tecnología quirúrgica avanzada para casos seleccionados según criterio médico.</p>
-                    </div>
-                    <div class="card">
-                        <div class="card-icon"><i class="ph ph-monitor"></i></div>
-                        <h3 class="card-title">Videotoracoscopía</h3>
-                        <p class="card-text">Técnica de visualización y abordaje quirúrgico torácico utilizada en diferentes patologías.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. Sección: ¿Cuándo Consultar? -->
-        <section class="when-to-consult section-padding" id="cuando-consultar">
-            <div class="container">
-                <div class="consult-grid">
-                    <div class="consult-content">
-                        <h2 class="section-title">¿Cuándo consultar con un cirujano de tórax?</h2>
-                        <p class="section-description">Una evaluación especializada puede ser necesaria cuando existen hallazgos, síntomas o diagnósticos relacionados con el tórax, pulmones, pleura o mediastino.</p>
-                        
-                        <ul class="check-list">
-                            <li><i class="ph-fill ph-check-circle"></i> Nódulos o lesiones pulmonares</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Derrame pleural</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Neumotórax</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Masas o lesiones mediastínicas</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Patologías pleurales</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Sospecha o diagnóstico de enfermedades torácicas que requieren evaluación quirúrgica</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Segunda opinión médica</li>
-                            <li><i class="ph-fill ph-check-circle"></i> Evaluación de exámenes e imágenes</li>
-                        </ul>
-                        
-                        <div class="medical-note">
-                            <i class="ph ph-info"></i>
-                            <p><strong>Nota médica:</strong> Cada caso debe ser evaluado individualmente. La indicación de tratamiento o cirugía depende del diagnóstico, antecedentes, exámenes e imágenes del paciente.</p>
-                        </div>
-                    </div>
-                    <div class="consult-image-placeholder bg-light rounded-lg">
-                        <!-- Espacio en blanco o imagen secundaria sutil -->
-                        <div class="abstract-shape"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. Sección: Áreas de Enfoque -->
-        <section class="focus-areas section-padding bg-light" id="areas-enfoque">
-            <div class="container">
-                <div class="section-header text-center">
-                    <h2 class="section-title">Áreas de evaluación y tratamiento</h2>
-                </div>
-                
-                <div class="cards-grid-3">
-                    <div class="card focus-card">
-                        <h3 class="card-title">Patologías pulmonares</h3>
-                        <p class="card-text">Evaluación de lesiones, nódulos o enfermedades pulmonares que requieren análisis quirúrgico especializado.</p>
-                    </div>
-                    <div class="card focus-card">
-                        <h3 class="card-title">Patologías pleurales</h3>
-                        <p class="card-text">Evaluación de condiciones que afectan la pleura, como derrames, neumotórax u otras alteraciones torácicas.</p>
-                    </div>
-                    <div class="card focus-card">
-                        <h3 class="card-title">Mediastino</h3>
-                        <p class="card-text">Evaluación de masas, tumores o alteraciones ubicadas en la zona central del tórax.</p>
-                    </div>
-                    <div class="card focus-card">
-                        <h3 class="card-title">Cirugía torácica mínimamente invasiva</h3>
-                        <p class="card-text">Abordajes modernos para casos seleccionados, definidos según criterio médico.</p>
-                    </div>
-                    <div class="card focus-card">
-                        <h3 class="card-title">Cirugía robótica torácica</h3>
-                        <p class="card-text">Tecnología quirúrgica avanzada para procedimientos seleccionados, con foco en precisión y planificación.</p>
-                    </div>
-                    <div class="card focus-card">
-                        <h3 class="card-title">Broncoscopia intervencional</h3>
-                        <p class="card-text">Evaluación y procedimientos especializados de la vía aérea, según indicación clínica.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. Sección Tecnología y Precisión -->
-        <section class="technology section-padding dark-section" id="tecnologia">
-            <div class="container">
-                <div class="tech-grid">
-                    <div class="tech-image">
-                        <img src="assets/img/robotic-surgery.png" alt="Tecnología Quirúrgica Robótica" class="rounded-lg shadow-lg">
-                    </div>
-                    <div class="tech-content">
-                        <h2 class="section-title text-white">Tecnología quirúrgica al servicio de una evaluación precisa</h2>
-                        <p class="section-description text-light">La cirugía torácica moderna integra planificación, visualización avanzada y técnicas mínimamente invasivas para abordar patologías complejas del tórax. El objetivo es definir la mejor alternativa para cada paciente, de acuerdo con su diagnóstico, antecedentes e imágenes.</p>
-                        
-                        <div class="tech-concepts">
-                            <div class="tech-item">
-                                <i class="ph ph-target"></i>
-                                <span>Precisión quirúrgica</span>
-                            </div>
-                            <div class="tech-item">
-                                <i class="ph ph-clipboard-text"></i>
-                                <span>Planificación individualizada</span>
-                            </div>
-                            <div class="tech-item">
-                                <i class="ph ph-activity"></i>
-                                <span>Tecnología mínimamente invasiva</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 6. Sección Proceso de Atención -->
-        <section class="process section-padding" id="proceso">
-            <div class="container">
-                <div class="section-header text-center">
-                    <h2 class="section-title">Un proceso claro para tomar mejores decisiones médicas</h2>
-                </div>
-                
-                <div class="process-steps">
-                    <div class="step">
-                        <div class="step-number">1</div>
-                        <h3 class="step-title">Solicitud de evaluación</h3>
-                        <p class="step-text">El paciente agenda una consulta o solicita orientación inicial.</p>
-                    </div>
-                    <div class="step-connector"></div>
-                    <div class="step">
-                        <div class="step-number">2</div>
-                        <h3 class="step-title">Revisión de antecedentes</h3>
-                        <p class="step-text">Se consideran síntomas, historia clínica, exámenes e imágenes disponibles.</p>
-                    </div>
-                    <div class="step-connector"></div>
-                    <div class="step">
-                        <div class="step-number">3</div>
-                        <h3 class="step-title">Consulta especializada</h3>
-                        <p class="step-text">El doctor explica el diagnóstico, alternativas y próximos pasos de forma clara.</p>
-                    </div>
-                    <div class="step-connector"></div>
-                    <div class="step">
-                        <div class="step-number">4</div>
-                        <h3 class="step-title">Plan médico personalizado</h3>
-                        <p class="step-text">Se define la conducta más adecuada: seguimiento, nuevos estudios, tratamiento o eventual cirugía.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 7. Sección Sobre el Doctor -->
-        <section class="about section-padding bg-light" id="sobre-mi">
-            <div class="container">
-                <div class="about-grid">
-                    <div class="about-image">
-                        <img src="assets/img/doctor-portrait.png" alt="Dr. Huáscar Rodríguez Galbán" class="rounded-lg shadow-lg">
-                    </div>
-                    <div class="about-content">
-                        <h2 class="section-title mb-1">Dr. Huáscar Rodríguez Galbán</h2>
-                        <span class="about-subtitle">Cirujano de Tórax | Especialista en Cirugía Robótica</span>
-                        
-                        <p class="about-text">El Dr. Huáscar Rodríguez Galbán es médico especialista en Cirugía de Tórax, con experiencia en cirugía torácica avanzada, técnicas mínimamente invasivas, cirugía robótica, videotoracoscopía y broncoscopia intervencional.</p>
-                        <p class="about-text">Su enfoque combina precisión técnica, criterio médico y una comunicación clara para que cada paciente entienda su diagnóstico y las alternativas disponibles.</p>
-                        
-                        <ul class="doctor-bullets">
-                            <li><i class="ph-fill ph-caret-right"></i> Cirujano de Tórax</li>
-                            <li><i class="ph-fill ph-caret-right"></i> Especialista en Cirugía Robótica</li>
-                            <li><i class="ph-fill ph-caret-right"></i> Experiencia en técnicas mínimamente invasivas</li>
-                            <li><i class="ph-fill ph-caret-right"></i> Enfoque en patologías pulmonares, pleurales y mediastínicas</li>
-                            <li><i class="ph-fill ph-caret-right"></i> Participación académica en formación y perfeccionamiento médico</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 8. Sección FAQ -->
-        <section class="faq section-padding" id="faq">
-            <div class="container faq-container">
-                <div class="section-header text-center">
-                    <h2 class="section-title">Preguntas frecuentes</h2>
-                </div>
-                
-                <div class="accordion">
-                    <div class="accordion-item">
-                        <button class="accordion-header">
-                            ¿Necesito una orden médica para consultar?
-                            <i class="ph ph-caret-down"></i>
-                        </button>
-                        <div class="accordion-content">
-                            <p>Depende del caso y del sistema de atención. Si ya cuentas con exámenes, imágenes o una derivación médica, es recomendable llevarlos a la consulta.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item">
-                        <button class="accordion-header">
-                            ¿Qué exámenes debería llevar?
-                            <i class="ph ph-caret-down"></i>
-                        </button>
-                        <div class="accordion-content">
-                            <p>Idealmente llevar informes, scanner, radiografías, exámenes previos y cualquier antecedente clínico relevante.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item">
-                        <button class="accordion-header">
-                            ¿La primera consulta define si necesito cirugía?
-                            <i class="ph ph-caret-down"></i>
-                        </button>
-                        <div class="accordion-content">
-                            <p>La consulta permite evaluar el caso, revisar antecedentes y definir los próximos pasos. No todos los pacientes requieren cirugía.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item">
-                        <button class="accordion-header">
-                            ¿Qué es la cirugía torácica mínimamente invasiva?
-                            <i class="ph ph-caret-down"></i>
-                        </button>
-                        <div class="accordion-content">
-                            <p>Es un enfoque quirúrgico que utiliza técnicas modernas para abordar determinadas patologías del tórax. Su indicación depende de cada caso.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="accordion-item">
-                        <button class="accordion-header">
-                            ¿La cirugía robótica aplica para todos los pacientes?
-                            <i class="ph ph-caret-down"></i>
-                        </button>
-                        <div class="accordion-content">
-                            <p>No necesariamente. La cirugía robótica puede ser una alternativa en casos seleccionados, según diagnóstico, condiciones clínicas e indicación médica.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 9. CTA Final -->
-        <section class="cta-section section-padding" id="contacto">
-            <div class="container text-center">
-                <div class="cta-card">
-                    <h2 class="section-title">Agenda una evaluación especializada en Cirugía de Tórax</h2>
-                    <p class="section-description">Si tienes un diagnóstico, hallazgo en imágenes o necesitas una segunda opinión médica, agenda una consulta para revisar tu caso con un especialista.</p>
-                    
-                    <div class="cta-actions">
-                        <a href="#" class="btn btn-primary btn-large">
-                            Agendar evaluación <i class="ph ph-calendar-plus"></i>
-                        </a>
-                        <a href="#" class="btn btn-outline btn-large">
-                            Consultar por WhatsApp <i class="ph ph-whatsapp-logo"></i>
-                        </a>
-                    </div>
-                </div>
+                <a href="https://wa.me/[PLACEHOLDER]" target="_blank" rel="noopener" class="btn-primary btn-inverse">AGENDAR POR WHATSAPP &rarr;</a>
             </div>
         </section>
     </main>
 
-    <!-- 10. Footer -->
-    <footer class="footer">
-        <div class="container">
+    <!-- 3.9 FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
             <div class="footer-grid">
-                <div class="footer-brand">
-                    <h3>Dr. Huáscar Rodríguez Galbán</h3>
-                    <p>Cirugía de Tórax</p>
-                    <p class="footer-location"><i class="ph ph-map-pin"></i> Atención en Santiago / Providencia</p>
+                <div class="footer-col-1">
+                    <div class="footer-name">DR. HUÁSCAR RODRÍGUEZ GALBÁN</div>
+                    <div class="footer-sub">Cirugía de Tórax &middot; Cirugía Robótica</div>
+                    <div class="footer-legal">RUT: 24.330.990-5<br>Reg. SIS: 315419</div>
                 </div>
-                
-                <div class="footer-links">
-                    <a href="#especializacion">Especialización</a>
-                    <a href="#cuando-consultar">¿Cuándo consultar?</a>
-                    <a href="#sobre-mi">El Doctor</a>
+                <div class="footer-col-2">
+                    <ul class="footer-nav">
+                        <li><a href="#perfil">Práctica</a></li>
+                        <li><a href="#trayectoria">Trayectoria</a></li>
+                        <li><a href="#tecnologia">Tecnología</a></li>
+                        <li><a href="#centros">Centros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
                 </div>
-                
-                <div class="footer-contact">
-                    <a href="#" class="btn btn-primary btn-sm mb-1 text-center">Reserva de hora</a>
-                    <a href="#" class="btn btn-secondary btn-sm text-center">
-                        <i class="ph ph-whatsapp-logo"></i> WhatsApp
-                    </a>
+                <div class="footer-col-3">
+                    <ul class="footer-nav">
+                        <li><a href="#" target="_blank" rel="noopener">LinkedIn &nearr;</a></li>
+                        <li><a href="#" target="_blank" rel="noopener">Google Scholar &nearr;</a></li>
+                    </ul>
                 </div>
             </div>
             
-            <div class="footer-disclaimer">
-                <p><i class="ph ph-warning-circle"></i> La información de este sitio es orientativa y no reemplaza una consulta médica.</p>
-            </div>
+            <hr class="footer-divider">
             
-            <div class="footer-copyright">
-                <p>&copy; 2026 Dr. Huáscar Rodríguez Galbán. Todos los derechos reservados.</p>
+            <div class="footer-bottom">
+                &copy; 2026 Dr. Huáscar Rodríguez Galbán. Todos los derechos reservados. &middot; Diseño: Antigravity AI
             </div>
         </div>
     </footer>
-
-    <!-- Floating WhatsApp -->
-    <a href="#" class="floating-whatsapp" aria-label="Contactar por WhatsApp">
-        <i class="ph ph-whatsapp-logo"></i>
-    </a>
-
-    <!-- Custom JS -->
-    <script src="assets/js/main.js"></script>
 </body>
 </html>
